@@ -1,2 +1,2 @@
-# RISC-V_Pipelined
-RISC-V 32I Pipelined Processor Core in Verilog
+## How does the pipelined RISC V processor work IRL and how is it different from the single cycle one?
+
